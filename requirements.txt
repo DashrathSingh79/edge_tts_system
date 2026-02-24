@@ -1,3 +1,1 @@
-gTTs
 edge_tts
-pyttsx3
